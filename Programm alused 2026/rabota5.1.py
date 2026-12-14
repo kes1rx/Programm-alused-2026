@@ -142,9 +142,9 @@ rekursiooni_vastus = faktorial_rekursioon(arv)
 print(f"Arvu {arv} faktoriaal rekursiooniga on: {rekursiooni_vastus}")
 
 
-# =====================================
+
 # LAMBDA KASUTAMINE JÄRJESTAMISEL
-# =====================================
+
 
 print("\n--- Lambda kasutamine järjestamisel ---")
 
