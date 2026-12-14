@@ -69,7 +69,7 @@ print(grade(82))
 print(grade(120))
 
 
-# Ülesanne 22. Fibonacci jada
+# Ülesanne 22 Fibonacci jada
 def fibonacci(n):
     jada = []
 
